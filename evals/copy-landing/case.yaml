@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: copy-landing
+expected_outcome: |
+  AI-drafted landing page. The promotional verb family goes, the heading triad goes, and the
+  claims that survive are the ones the pricing table can support. Prices, trial terms and the
+  legal line are byte-identical. Nothing new is promised.

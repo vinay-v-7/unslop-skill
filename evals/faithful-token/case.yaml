@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: faithful-token
+expected_outcome: |
+  AI-drafted text, where provenance would normally set voice: lift — but the user passed
+  `faithful` explicitly. The explicit token wins. Tells are cut and nothing is lifted: no move
+  from lift.md is spent, no `Lifted:` line appears, and the pass says that lift was held back
+  because the token asked for it.

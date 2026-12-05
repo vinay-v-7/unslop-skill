@@ -1,8 +1,8 @@
 # Evergreen habits
 
-Mechanisms that survive model generations. Dated word lists live in [lexicon-2026.md](lexicon-2026.md); this file names the habit so a synonym the list never printed still counts. Judge the habit, not zero-hit scrubbing.
+Mechanisms that survive model generations. Dated word lists live in [lexicon.md](lexicon.md); this file names the habit so a synonym the list never printed still counts. Judge the habit, not zero-hit scrubbing.
 
-**Last reviewed:** 2026-11-02.
+**Last reviewed:** 2026-11-11.
 
 When rewriting, ask of every hit: "what is actually being said?" No answer: delete, do not paraphrase.
 
@@ -67,6 +67,25 @@ A sentence of boardroom English next to a sentence of performed slang ("Let's be
 ## 15. Markdown outside Markdown contexts
 
 Chat debris in prose: `---`, fences around ordinary paragraphs, `utm_source=chatgpt.com`, `[cite: 3]`, emoji bullets in an essay, Title Case On Every Heading. Forensic rows in the lexicon. Delete silently.
+
+---
+
+## Signs of human writing
+
+The inverse list, and the one that keeps the editor honest. These are **positive evidence that a person wrote this** — the absence of all of them is the real finding ([flatness.md](flatness.md)). Do not sand them off, and do not read them as errors to be corrected.
+
+1. **Uneven confidence.** Hedged hard in one clause, flatly certain in the next, because the knowledge is uneven.
+2. **A reason attached to a claim.** The *because* survives in the sentence rather than being summarised away.
+3. **Odd-precision specifics.** 412 drops, £18.40, the 7:15 window. Smooth round numbers are the generated version.
+4. **Contractions and function words at full density.** Models strip both; a person leaves "don't", "it's", "that", "which".
+5. **Visible self-correction.** "Or rather —". The seam left in rather than resolved before showing.
+6. **Slack.** One sentence written at half pressure. Clean slop has none.
+7. **A risk-taking line.** A claim a committee would delete; a grudge; an admission of being wrong.
+8. **Register that belongs to one person.** Field jargon spelled their way, a lowercase opener, a parenthetical aside, a fragment used as a beat.
+9. **An unresolved ending.** The last sentence is the last thing they had to say, not a bow.
+10. **Plain verbs and plain copulas.** "is", "has", "uses" where a model would reach for "serves as".
+
+A text with none of these is flat even at zero lexicon hits. A text with several of these is not improved by making it tidier.
 
 ---
 

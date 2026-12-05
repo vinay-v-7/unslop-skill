@@ -1,6 +1,6 @@
-# Example: generic essay, before / v1 residue / v2
+# Example: generic essay, before / v1 residue / v3
 
-Teaching example. Source: a typical AI-written school essay. Mode `essay`, provenance AI-drafted, tier `strict`, volume `free`. Adapted from asavvin-pixel/unslop.
+Teaching example. Source: a typical AI-written school essay. Mode `essay` · `standard` · AI-drafted · tier `strict` · volume `free` · `voice: lift`. Adapted from asavvin-pixel/unslop.
 
 What v1 did: removed the title-as-definition opener, "In a world filled with distractions", the rule-of-three lists, the per-paragraph closing summaries, and "In conclusion". Left an honest gap instead of an invented statistic.
 
@@ -11,7 +11,7 @@ What v1 left (category 19 / clean slop), annotated:
 - "That's the whole exercise" — punchy one-liner landing
 - "Most stress isn't about the present, it's about…" — negative parallelism, upgraded
 
-v2 keeps the epistemics (no invented effect size) and refuses those replacement tics. It does not insert stock slack.
+v3 keeps the epistemics (no invented effect size) and refuses those replacement tics. It does not insert stock slack. The v2 pass stopped once the page was clean; v3 then spends the essay lift budget on what the clean page was missing.
 
 ## Before
 
@@ -33,20 +33,28 @@ However, mindfulness is not a quick solution to every problem. It requires patie
 
 In conclusion, mindfulness offers many valuable benefits. It can reduce stress, strengthen concentration, improve emotional control, support healthier relationships, and encourage better habits. By helping people become more aware of the present moment, mindfulness allows them to respond to life with greater clarity and purpose. In a fast-moving and often stressful world, this simple practice can provide a meaningful path toward greater well-being.
 
-## After (v2)
+## After (v3)
 
 Mindfulness
 
 Mindfulness means paying attention to what is happening now, without rushing to judge it. It's usually taught through meditation, but it works the same way while you eat, walk, or listen to someone talk.
 
-The clearest use is with stress. Most stress is about a future that hasn't happened or a past you can't edit. Attention spent there doesn't work on the problem. Bringing it back to the current moment doesn't make the problem smaller. It stops the problem from multiplying inside your head.
+The clearest use is with stress. Most stress is about a future that hasn't happened or a past you can't edit, which is why attention spent there does nothing to the problem. Bringing it back to the current moment doesn't make the problem smaller. It stops the problem from multiplying inside your head.
 
 Anger arrives and the reaction usually arrives with it. Mindfulness puts a gap in there. In the gap you can notice what you're feeling, ask where it came from, and pick a response. The feeling stays. It just stops making your decisions.
 
 Attention itself is trainable, and this is the least mystical part of the practice. Your mind wanders. You notice it wandered. You bring it back. Same rep on a cushion or in a meeting. The claim that it makes students study better and employees work faster is plausible and widely repeated; I don't have evidence in front of me for how large the effect is.
 
-It also makes people easier to be around, or so the argument goes: someone who is actually present listens better and gets defensive less often. And it can catch automatic habits, like eating because you're tense, or opening your phone without deciding to.
+It probably also makes people easier to be around, because someone who is actually present listens better and gets defensive less often. It can catch automatic habits too — eating because you're tense, opening your phone without deciding to.
 
-None of this is fast. It takes patience and repetition, and a few minutes a day is a reasonable place to start. The goal was never an empty mind. It's to meet hard experiences with a little more calm and a little more curiosity.
+None of this is fast. It takes patience and repetition, and a few minutes a day is a reasonable place to start. The goal was never an empty mind. What would it even mean to have one?
 
-v2 still cannot make this a good essay. The source has no named study, no duration of a real practice, no critic. Those have to come from the author ([interview.md](../references/interview.md)).
+## The lift, named
+
+Three moves out of the essay's 3–4 budget, all on material the source already had:
+
+- *Restore the because* — "which is why attention spent there does nothing to the problem". The source stated both halves in separate sentences; the edit puts the reason inside the claim.
+- *Commit* — "or so the argument goes" went, and "probably" moved onto the clause it actually qualifies. Confidence is now uneven, which is what real knowledge looks like.
+- *Ask a real question* — the close. The source's own "the goal is not to empty the mind" became a question the essay does not answer, instead of a bow.
+
+**No facts entered.** Still no named study, no effect size, no duration of a real practice, no critic. v3 cannot invent those either; they have to come from the author ([interview.md](../references/interview.md)).

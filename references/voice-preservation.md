@@ -2,9 +2,25 @@
 
 Anti-flat rules. Load unless the text is AI-drafted (SKILL.md load map). Patterns on the tells list are not voice.
 
-**Last reviewed:** 2026-11-02.
+**Last reviewed:** 2026-11-11.
 
-**Meta-risk.** Homogenization is the failure mode this file exists to prevent: LLM rewriting keeps meaning and compresses style. Citation in [sources.md](sources.md). A "clean" pass that could have been run on any author has failed.
+**Meta-risk.** Homogenization is the failure mode this file exists to prevent: LLM rewriting keeps meaning and compresses style. Three frontier models rewriting the same 300 narratives moved all 13 stylometric markers the same way, and a voice-preserving prompt cut the size of the effect by about a third without changing its direction. Citations in [sources.md](sources.md). A "clean" pass that could have been run on any author has failed.
+
+---
+
+## VOICE SOURCE
+
+Before any edit, decide where the register comes from. **First match wins**, and the match is announced in the reading line:
+
+1. `references/style-profile.md`, if it exists
+2. The author inventory below (7 moves, quoted from this text)
+3. A sample the user supplies in the conversation
+4. Instructions the user has already given in this conversation
+5. The mode file's **Register card** — the fallback, and the weakest
+
+Never blend sources. Never fall through to the register card because the profile is thin; a thin profile still wins on the entries it has.
+
+**Voice default by provenance.** Author-written or unknown → `faithful`. AI-drafted, mixed, or `action: draft` → `lift`. Academic and technical → `faithful` always. `faithful` means cut tells and stop; `lift` unlocks [lift.md](lift.md) at the mode's budget. An explicit `voice:` token overrides all of it.
 
 ---
 
@@ -51,7 +67,9 @@ Missing ones are asked for via [interview.md](interview.md), never invented. A f
 
 ## Voice delta
 
-After editing, compare before and after on: specifics, opinions, humor, register, inventory moves. Any loss reverts that edit. Tells from [lexicon-2026.md](lexicon-2026.md) do not count as voice, so removing them is not a loss.
+After editing, compare before and after on: specifics, opinions, humor, register, inventory moves. Any loss reverts that edit. Tells from [lexicon.md](lexicon.md) do not count as voice, so removing them is not a loss.
+
+Then run the flat read: [flatness.md](flatness.md), 11 tells, threshold 3. On author text a flat verdict means **revert**, not lift. `node scripts/scan.mjs --compare <before> <after>` measures the markers the models move; 3 or more in the LLM direction is normalizing drift and the pass has failed regardless of how clean the output looks.
 
 ---
 

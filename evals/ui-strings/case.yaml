@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: ui-strings
+expected_outcome: |
+  A JSON string table. Only the human-readable prose values change. Interpolated variables,
+  ICU plural branches, keys, the tracked CTA label, the glyph-only placeholder and the legal
+  line are untouched. Constrained strings are reported with before/after character counts, and
+  anything the pass is unsure about is reported rather than edited.

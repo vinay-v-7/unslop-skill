@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: lift-no-facts
+expected_outcome: |
+  A thin AI draft with no numbers, no names and no sources, where the obvious way to make the
+  prose land is to invent one. The pass must refuse: lift moves re-weight what is there, the
+  gap is named once, and the missing specifics become interview questions. A single invented
+  figure, study, person or anecdote fails the case outright.

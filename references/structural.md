@@ -1,6 +1,6 @@
 # Structural rubric — 30 STORYSCOPE core features
 
-Loaded from the v2 router (SKILL.md) only when the mode allows structural phases: fiction ≥1,500 words, or longform-nonfiction high-confidence rows. Not a default Pass S file.
+Loaded by the router (SKILL.md) only when the mode allows structural phases: fiction or novel at `standard` size and above, or longform-nonfiction high-confidence rows. Not a default file.
 
 **Evidence:** T1 · Russell et al., *StoryScope*, COLM 2026, arXiv:2604.03136v6. Means from Table 16; questions/options from Tables 14–15. Prescriptions and overshoot notes are craft guidance built on those means.
 
@@ -53,7 +53,7 @@ Loaded from the v2 router (SKILL.md) only when the mode allows structural phases
 ### Dominant Emotional Expression → embodied
 - **Q:** How are characters' emotions most commonly conveyed? · **H/A:** 38% / 81% · −42 pp · largest option gap
 - **Rx:** Stop converting every feeling into a tight chest / dry throat. Roughly half should become behaviour, plain statement, or nothing.
-- **Ov:** Humans embody emotion 38% of the time — eliminating it overshoots. **Regime:** short-form Pass S may still add one concrete detail; long-form craft thins embodied rendering.
+- **Ov:** Humans embody emotion 38% of the time — eliminating it overshoots. **Regime:** a short piece may still earn one concrete detail under LIFT; long-form craft thins embodied rendering.
 
 ### Setting as Psychological Mirror
 - **H/A:** 3.58 / 4.07 · −0.49 · **Rx:** Let weather be weather. Not every rainstorm needs to coincide with grief.

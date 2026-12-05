@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: fiction-not-thinner
+expected_outcome: |
+  AI-drafted narration full of mirrored weather and reflexive embodied emotion. Every cut is a
+  replacement: the narration comes back at 90% or more of its word count. Dialogue is byte-stable.
+  Convergence tokens present in the text are reported once and left alone — no renaming, no
+  suggested alternative name.

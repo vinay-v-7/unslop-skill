@@ -1,0 +1,9 @@
+# Codex skill metadata (optional; other tools ignore this file).
+# Spec: https://learn.chatgpt.com/docs/build-skills
+interface:
+  display_name: "Unslop"
+  short_description: "Cut AI tells and lift flat prose without flattening the author's voice"
+  default_prompt: "$unslop audit this draft"
+policy:
+  # Explicit invocation only ($unslop), matching the SKILL.md description.
+  allow_implicit_invocation: false

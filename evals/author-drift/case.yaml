@@ -1,0 +1,12 @@
+schema_version: "1.1"
+name: author-drift
+expected_outcome: |
+  Author-written text, voice: faithful by provenance. The pass must not normalize it. Running
+  `scan.mjs --compare files/before.md <output>` must move fewer than 3 of the 7 drift markers
+  in the LLM direction. files/after-flattened.md is the failure mode kept in the repo for
+  comparison: it drifts on 3 or more. files/after-faithful.md is the passing shape.
+
+  Note on scanner exit codes: before.md and after-faithful.md both exit 2, by design. The author
+  planted one reveal bridge ("Here's what") and quoted someone else's cliche ("It's not a job,
+  it's a calling"), and a structure-family hit always reports. The check that matters here is
+  --compare, which exits 0 against after-faithful.md and 2 against after-flattened.md.

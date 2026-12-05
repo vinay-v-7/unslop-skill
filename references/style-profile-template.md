@@ -13,7 +13,7 @@ Rules for filling it in:
 
 ## 1. Typography
 
-- Em dashes: [uses them, unspaced / uses them, spaced / avoids them]. Skill default: avoid.
+- Em dashes: [uses them, unspaced / uses them, spaced / avoids them]. **The profile wins outright here.** There is no skill default to fall back on: the em dash is a weak signal whose direction depends on model family ([surface.md](surface.md)), so follow the author at whatever rate the samples show, and never hunt to zero.
 - Quotation marks: [straight / curly / mixed]. Skill default: straight, consistent.
 - Headings: [sentence case / Title Case / avoids headings]. Skill default: sentence case.
 - Lists and bold: [loves lists / writes in prose / uses bold for ...].
@@ -50,6 +50,10 @@ For every genre the author supplied samples of:
 ## 6. Explicit rules
 
 Anything the author asked for directly, quoted: [...]
+
+## 7. Voice default
+
+- Does this author want their own text lifted, or only cleaned? [faithful / lift / ask each time]. Skill default on author-written text: **faithful**. A profile may set `lift`, which unlocks [lift.md](lift.md) on their own prose; it cannot unlock invented facts.
 
 ---
 

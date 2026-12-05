@@ -2,7 +2,7 @@
 
 Ask for specifics. Do not invent them. One round. At most three questions.
 
-Load from pipeline step ADD, or when `action: draft` has notes but no evidence.
+Load from pipeline step LIFT, or when `action: draft` has notes but no evidence ([drafting.md](drafting.md)).
 
 ---
 
@@ -19,7 +19,7 @@ Load from pipeline step ADD, or when `action: draft` has notes but no evidence.
 
 ## The 5-line spine
 
-When drafting from notes, or when ADD needs raw material, extract or ask until you can fill:
+When drafting from notes, or when LIFT needs raw material, extract or ask until you can fill:
 
 1. **Moment** — when and where, concrete
 2. **Number** — one odd-precision figure with a referent
@@ -40,3 +40,13 @@ You do not need all five in the finished text. You need to know which ones exist
 - "What should the reader do on Monday?"
 
 Do not ask workshop questions ("how did that feel?"). Do not add a sincerity frame to their answer. Put the fact in flat.
+
+---
+
+## The voice question
+
+One extra question, and the only one that is not about facts. Ask it when the text is author-written and the provenance default (`faithful`) might be wrong — that is, when the author has asked for more than a clean-up, or when you can see a sentence you could make land harder but have no mandate to touch.
+
+> "Do you want this only cleaned, or do you want me to push the writing — same facts, bolder sentences?"
+
+`faithful` is the default and the safe answer. `lift` unlocks [lift.md](lift.md) at the mode's budget and nothing else: still no new facts, still no new hedges, still the character floor. Do not ask this question on academic or technical text; there it is always faithful. Do not ask it twice in one session.

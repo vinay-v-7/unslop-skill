@@ -1,14 +1,16 @@
-# Lexicon 2026
+# Lexicon
 
-Dated word and phrase lists. The scanner reads **every markdown table whose header is** `id | pattern | kind | weight | family | action | evidence | era`. Counts and URLs live in [sources.md](sources.md). Habits (the durable mechanisms) live in [habits.md](habits.md).
+Dated word and phrase lists. The scanner reads **every markdown table whose header is** `id | pattern | kind | weight | family | action | evidence | era`. Counts and URLs live in [sources.md](sources.md). Habits (the durable mechanisms) live in [habits.md](habits.md). Flatness — the absence this file cannot see — lives in [flatness.md](flatness.md).
 
-**Last reviewed:** 2026-11-02.
+**Last reviewed:** 2026-11-11.
 
-**How to read a row.** `kind`: `word` (unicode letter-boundary), `phrase` (case-insensitive, word-bounded), `frame` (`_` = 1–3 tokens), `regex`. `action`: `forensic` (always a finding), `structure` (single-hit family), `density` (sum weights per paragraph), `weak` (report only). `evidence`: `vendor` | `community` | `weak`. Exact ratios stay in sources.md.
+**How to read a row.** `kind`: `word` (unicode letter-boundary), `phrase` (case-insensitive, word-bounded), `frame` (`_` = 1–3 tokens), `regex`. `action`: `forensic` (always a finding), `structure` (single-hit family), `density` (sum weights per paragraph), `weak` (report only), `convergence` (fiction and novel only, **report only**, never scored, never auto-edited). `evidence`: `vendor` | `community` | `paper` | `weak`. Exact ratios stay in sources.md.
 
 **How to update.** Add or edit a table row. Bump **Last reviewed**. Add the URL, access date, and evidence label in sources.md. Do not put counts here. Demote a dying tell by setting `action` to `weak` or `weight` to `0.5`; do not delete it until two consecutive reviews.
 
 **Scoring reminder (SKILL.md).** Forensic: always delete. Structure family, one hit: fix if AI-drafted; `[VOICE-CONFLICT]` if author-written; leave fiction dialogue. Density ≥3: rewrite the paragraph from its spine. Density 2: replace the weakest hit. Density ≤1: leave it. Never swap in a synonym from this file.
+
+**Style yes, facts never.** Everything here is a style pattern. Cutting one may not change a number, a name, a date, a citation, or an ask.
 
 ---
 
@@ -64,6 +66,15 @@ Model debris no human types into a finished text.
 | st-more-than-a | is more than a _ it | frame | 1 | corrective-framing | structure | vendor | opus-5.x |
 | st-more-than-an | is more than an _ it | frame | 1 | corrective-framing | structure | vendor | opus-5.x |
 | st-more-than-just | is more than just | phrase | 1 | corrective-framing | structure | community | evergreen |
+| st-isnt-about | isn't about _ it's about | frame | 1 | corrective-framing | structure | community | 2026 |
+| st-less-about | less about _ than about | frame | 1 | corrective-framing | structure | community | 2026 |
+| st-think-of-it-not | think of it not as | phrase | 1 | corrective-framing | structure | community | 2026 |
+| st-not-a-bug | not a bug, it's a feature | phrase | 1 | corrective-framing | structure | community | evergreen |
+| st-remains-unclear | remains unclear at this time | phrase | 1 | disclaimer | structure | community | mid-2026 |
+| st-no-public-record | there is no public record of | phrase | 1 | disclaimer | structure | community | mid-2026 |
+| st-sources-vary | sources vary on | phrase | 1 | disclaimer | structure | weak | mid-2026 |
+| st-the-answer-is | the answer? | phrase | 1 | reveal-bridge | structure | community | 2026 |
+| st-what-changed | what changed? | phrase | 1 | reveal-bridge | structure | community | 2026 |
 
 ---
 
@@ -82,6 +93,12 @@ Model debris no human types into a finished text.
 | opus-just-as-important | just as important | phrase | 1 | significance | density | vendor | opus-5.x |
 | opus-can-help-you | can help you | phrase | 1 | helpfulness | density | vendor | opus-5.x |
 | opus-makes-easier | makes it easier | phrase | 1 | helpfulness | density | vendor | opus-5.x |
+| opus-worth-your | worth your time | phrase | 1 | helpfulness | density | community | opus-5.x |
+| opus-the-upshot | the upshot | phrase | 1 | transition | density | community | opus-5.x |
+| opus-which-brings | which brings us to | phrase | 1 | transition | density | community | evergreen |
+| opus-matters-here | what matters here | phrase | 1.5 | significance | density | vendor | opus-5.x |
+| opus-real-significance | the real significance | phrase | 1.5 | significance | density | community | opus-5.x |
+| opus-stakes-are | the stakes are | phrase | 0.8 | significance | density | community | opus-5.x |
 
 ---
 
@@ -103,6 +120,58 @@ Model debris no human types into a finished text.
 | astra-challenge | challenge | word | 0.4 | evaluative | density | community | gpt-6-astra |
 | astra-clearer | clearer | word | 0.4 | evaluative | density | community | gpt-6-astra |
 | astra-echoed | echoed | word | 0.8 | evaluative | density | community | gpt-6-astra |
+| astra-may-suggest | may suggest | phrase | 0.8 | hedge | density | community | gpt-6-astra |
+| astra-could-argue | one could argue | phrase | 1 | hedge | density | community | gpt-6-astra |
+| astra-tends-to-be | tends to be the case | phrase | 1 | hedge | density | community | gpt-6-astra |
+| astra-nuanced | nuanced | word | 0.6 | evaluative | density | community | gpt-6-astra |
+| astra-compelling | compelling | word | 0.6 | evaluative | density | community | gpt-6-astra |
+| astra-noteworthy | noteworthy | word | 0.8 | evaluative | density | community | gpt-6-astra |
+
+---
+
+## Gemini 4 Argon `[vendor]`
+
+Argon's tells are not Astra's or Opus's: stock clichés, emphatic adjectives, formal transitions, and em dashes at roughly five times Astra's rate. Counts in [sources.md](sources.md). Do not hunt Argon's dashes to zero either — its rate is still under the pre-ChatGPT human rate.
+
+| id | pattern | kind | weight | family | action | evidence | era |
+|---|---|---|---|---|---|---|---|
+| argon-half-battle | half the battle | phrase | 1.5 | stock | density | vendor | gemini-4-argon |
+| argon-bridges-gap | bridges the gap | phrase | 1.5 | stock | density | vendor | gemini-4-argon |
+| argon-crystal-clear | crystal clear | phrase | 1.2 | stock | density | vendor | gemini-4-argon |
+| argon-heavy-lifting | heavy lifting | phrase | 1 | stock | density | vendor | gemini-4-argon |
+| argon-gold-standard | gold standard | phrase | 1.2 | stock | density | vendor | gemini-4-argon |
+| argon-comprehensive-guide | this comprehensive guide | phrase | 1.5 | stock | density | vendor | gemini-3.1-pro |
+| argon-incredible | incredible | word | 0.8 | intensifier | density | vendor | gemini-4-argon |
+| argon-incredibly | incredibly | word | 0.8 | intensifier | density | vendor | gemini-4-argon |
+| argon-fantastic | fantastic | word | 0.8 | intensifier | density | vendor | gemini-4-argon |
+| argon-absolutely | absolutely | word | 0.6 | intensifier | density | vendor | gemini-3.1-pro |
+| argon-truly | truly | word | 0.6 | intensifier | density | community | gemini-4-argon |
+| argon-remarkably | remarkably | word | 0.6 | intensifier | density | community | gemini-4-argon |
+| argon-genuinely | genuinely | word | 0.5 | intensifier | density | weak | gemini-4-argon |
+| argon-furthermore-bare | furthermore | word | 0.4 | transition | density | vendor | gemini-4-argon |
+| argon-additionally-bare | additionally | word | 0.4 | transition | density | vendor | gemini-4-argon |
+
+---
+
+## Tradeoff, superlative, balance frames
+
+Argon-era mannered prose reaches for a balance it never priced. A real tradeoff names both costs; these name neither.
+
+| id | pattern | kind | weight | family | action | evidence | era |
+|---|---|---|---|---|---|---|---|
+| trade-strikes-balance | strikes a balance | phrase | 1.5 | tradeoff | density | community | 2026 |
+| trade-balancing-act | a balancing act | phrase | 1.2 | tradeoff | density | community | 2026 |
+| trade-best-of-both | best of both worlds | phrase | 1.5 | tradeoff | density | community | evergreen |
+| trade-double-edged | double-edged sword | phrase | 1.5 | tradeoff | density | community | evergreen |
+| trade-comes-down-to | it all comes down to | phrase | 1.2 | tradeoff | density | community | evergreen |
+| trade-sweet-spot | the sweet spot | phrase | 1 | tradeoff | density | community | evergreen |
+| trade-there-is-tradeoff | there is a tradeoff between | phrase | 0.8 | tradeoff | density | weak | 2026 |
+| sup-one-of-most | one of the most | phrase | 1 | superlative | density | community | evergreen |
+| sup-single-most | the single most | phrase | 1.2 | superlative | density | community | evergreen |
+| sup-best-in-class | best-in-class | phrase | 1.2 | superlative | density | community | evergreen |
+| sup-world-class | world-class | phrase | 1.2 | superlative | density | community | evergreen |
+| sup-cannot-overstated | cannot be overstated | phrase | 1.5 | superlative | density | community | evergreen |
+| sup-nothing-short | nothing short of | phrase | 1.2 | superlative | density | community | evergreen |
 
 ---
 
@@ -191,4 +260,29 @@ One isolated hit is not a finding. A cluster still is.
 | leg-transformative | transformative | word | 0.5 | legacy | density | community | gpt-4o |
 | leg-underscore | underscore | word | 0.5 | legacy | density | community | gpt-4o |
 | dash-em | — | regex | 0.25 | dash | weak | vendor | 2026 |
-| dash-em-unicode | \u2014 | regex | 0.25 | dash | weak | vendor | 2026 |
+
+One row for the em dash, not two. The scanner counts the character once and reports density only; [surface.md](surface.md) sets the per-family expectation (Argon ≈5× Astra, Opus 5.5 near zero).
+
+---
+
+## Fiction convergence `[paper]` — report only, never auto-edited
+
+Hamilton & Mimno (EMNLP 2026) sampled 20,000 stories from four frontier models on bare "write a story" prompts. **11 Core tokens appear in 88.3% of them**: three names, seven professions, one location. The tokens are rare in published fiction and in pre-training data; the authors trace them to a few thousand preference-tuning stories.
+
+These rows are **not a banlist**. A lighthouse keeper named Elias is a legitimate story. The finding is only that a model reaching for a story reaches here first. Action `convergence`: the scanner reports hits in fiction, novel, and poetry modes only, scores nothing, and the skill never edits on them. It tells the author, once, in the report. The author decides.
+
+| id | pattern | kind | weight | family | action | evidence | era |
+|---|---|---|---|---|---|---|---|
+| conv-elias | Elias | word | 0 | convergence | convergence | paper | 2026 |
+| conv-mara | Mara | word | 0 | convergence | convergence | paper | 2026 |
+| conv-elara | Elara | word | 0 | convergence | convergence | paper | 2026 |
+| conv-keeper | keeper | word | 0 | convergence | convergence | paper | 2026 |
+| conv-clockmaker | clockmaker | word | 0 | convergence | convergence | paper | 2026 |
+| conv-baker | baker | word | 0 | convergence | convergence | paper | 2026 |
+| conv-fisherman | fisherman | word | 0 | convergence | convergence | paper | 2026 |
+| conv-librarian | librarian | word | 0 | convergence | convergence | paper | 2026 |
+| conv-mayor | mayor | word | 0 | convergence | convergence | paper | 2026 |
+| conv-conductor | conductor | word | 0 | convergence | convergence | paper | 2026 |
+| conv-lighthouse | lighthouse | word | 0 | convergence | convergence | paper | 2026 |
+
+Second tier (not scanned; for the author's eye only): names *Marcus, Thomas, Lila, Clara, Sarah, Maya, Elian, Mira*; locations *village, attic*; professions *guard, captain, guardian, sailor, jeweler, priest, collector, blacksmith, miller, elder, restorer, cartographer, archivist, caretaker, apprentice, shopkeeper, postman, apothecary, curator, mapmaker, watchmaker, weaver, historian, innkeeper, scholar, hermit, custodian, stationmaster, mender*. Also frequent: titles on the pattern *The Lighthouse Keeper's Secret*, and the word *light* at ~3.2 uses per story. Full table in [sources.md](sources.md).

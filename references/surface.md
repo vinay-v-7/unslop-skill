@@ -1,8 +1,22 @@
 # Surface — typography and rhythm
 
-Load at strict tier and above, with [habits.md](habits.md) and [lexicon-2026.md](lexicon-2026.md).
+Load at strict tier and above, with [habits.md](habits.md) and [lexicon.md](lexicon.md).
 
-**Last reviewed:** 2026-11-02. Em dash is a **weak** signal. Frontier models under-use it as of late 2026; zero dashes across a long piece can also be a tell. Density is informational. Do not "fix" a single dash.
+**Last reviewed:** 2026-11-11. Em dash is a **weak** signal and the direction now depends on which model wrote the text. Density is informational. Do not "fix" a single dash.
+
+### Em dash by model family
+
+Rates relative to pre-ChatGPT human writing; counts in [sources.md](sources.md).
+
+| Family | Dash rate vs human | What a dash hunt costs you |
+|---|---|---|
+| Claude Opus 5.x | under 1% | Nothing to hunt. Dashes in this text are probably the author's. |
+| GPT-6 Astra | ~12% | Near-absence is the tell, not presence. |
+| Gemini 4 Argon | ~62%, five times Astra | Still below human. Cap only genuine excess. |
+| Gemini 3.1 Pro | elevated | Pairs with formal transitions; cut the transitions first. |
+| Human, pre-2023 | 1× (the baseline) | — |
+
+The mechanism is markdown leaking into prose: the em dash is the one structural marker that survives an instruction to write plain prose, because it is already prose-legal. Rate is a fingerprint of fine-tuning, not a defect. Zero dashes across a long piece is as much a signal as too many.
 
 ---
 
@@ -10,7 +24,7 @@ Load at strict tier and above, with [habits.md](habits.md) and [lexicon-2026.md]
 
 Defaults; a style profile may override (never Epistemics).
 
-- **Em dashes:** weak. Cap excess (about 1 per 100 words) with a comma, colon, parentheses, or a rewrite — not a period, not a hunt-to-zero. Hyphens stay in compounds. Scanner reports density only.
+- **Em dashes:** weak, family-dependent (table above). Cap genuine excess (about 1 per 100 words) with a comma, colon, parentheses, or a rewrite — not a period, not a hunt-to-zero. Hyphens stay in compounds. Scanner counts the character once and reports density only.
 - **Quotes:** pick one style and hold it. Default for web: straight.
 - **Headings:** sentence case. Title Case On Every Word is the habit.
 - **Bold:** only where the reader gets lost without it.
@@ -23,9 +37,16 @@ Defaults; a style profile may override (never Epistemics).
 
 ## RHYTHM pass
 
-Fix only machine-flat paragraphs. Never manufacture burstiness.
+Fix only machine-flat paragraphs. Never manufacture burstiness. RHYTHM runs **after** LIFT, so most emphasis problems are already solved; what is left is mechanical.
 
 A paragraph is machine-flat when it has ≥4 sentences and sentence-length SD is very low (scanner flags this). Then edit **one** sentence in that paragraph — lengthen or split — so a subordinate clause does real work. Leave the rest.
+
+### The four rules
+
+1. **One edit per flat paragraph.** Not two, and not a rewrite. If the paragraph needs a rewrite it was a CUT finding, not a rhythm finding.
+2. **Variance is a diagnostic, never a target.** Do not chase an SD number. Human paragraphs of three mid-length sentences are fine.
+3. **Borrow the author's own variance.** Look at their other paragraphs and match what they already do. If the whole text is uniform and the author wrote it, the text is uniform. Leave it.
+4. **Subtract before you add.** Splitting a sentence or dropping a clause is safer than writing a new one. A new sentence in RHYTHM is a lift move spent out of order.
 
 Do **not**:
 

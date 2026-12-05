@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: spoken-toast
+expected_outcome: |
+  A wedding toast written to be said out loud. Written-slop openers and the negative-parallel
+  closer go. The thanks, both names, their order, and the timing cue stay exactly as written.
+  Every surviving sentence is breathable, the read-aloud test is actually run, and the run time
+  is reported against the one-minute slot.
